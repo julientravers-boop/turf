@@ -102,6 +102,11 @@
 
   ul{margin:0;padding-left:22px}
   .why li{margin-bottom:10px;font-size:19px}
+  .expl{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:18px 22px;margin-top:16px}
+  .expl h3{font-family:Georgia,serif;font-size:22px;margin-bottom:6px}
+  .expl .intro{font-size:17px;margin-bottom:12px}
+  .expl .hx{display:flex;gap:12px;align-items:flex-start;margin:10px 0;font-size:16px}
+  .expl .hx .num{flex:0 0 auto;width:40px;height:40px;font-size:17px}
   .why{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:18px 22px 18px 40px}
   .note{font-size:16px;color:var(--muted);margin-top:10px}
 
@@ -223,9 +228,9 @@
  "date": "2026-12-05",
  "date_texte": "samedi 5 décembre 2026",
  "genere_le": "12h41",
- "statut": "pas_de_jeu",
- "raison_statut": "La presse est trop partagée sur la course du jour, ou il manque trop de données pour trancher.",
- "confiance": 3,
+ "statut": "jouer",
+ "raison_statut": "Il manque ce matin les statistiques. La page fait avec ce qu'elle a.",
+ "confiance": 5,
  "course": {
   "hippodrome": "Vincennes",
   "prix": "Prix de Saint-Georges-de-Didonne",
@@ -962,21 +967,21 @@
  ],
  "tickets": {
   "mise_quinte": 2,
-  "mise_place": 4,
+  "mise_place": 2,
   "presse": [
-   11,
    15,
-   6,
    13,
-   4
+   6,
+   11,
+   5
   ],
   "valeur": [
    {
-    "num": 11,
+    "num": 15,
     "role": "base"
    },
    {
-    "num": 15,
+    "num": 13,
     "role": "base"
    },
    {
@@ -984,30 +989,31 @@
     "role": "base"
    },
    {
-    "num": 1,
+    "num": 10,
     "role": "valeur"
    },
    {
-    "num": 14,
+    "num": 4,
     "role": "outsider"
    }
   ],
   "place": {
-   "num": 11,
-   "cote": 9.1
+   "num": 15,
+   "cote": 3.7
   }
  },
  "pourquoi": [
-  "Les bases sont retenues par 30 journaux sur 30 au moins, et le 11 est le premier choix de 10 d'entre eux.",
-  "Le 1 est moins joué par le public que ne le dit la presse, le 14 est l'outsider à la cote la plus cohérente.",
-  "En placé, le 11 offre le meilleur rapport entre ses chances et sa cote (9,1).",
-  "Aucun outsider n'est défendu par un titre spécialisé aujourd'hui, pris le moins joué par le public dans la fourchette de cotes."
+  "Le Solide a 27 % de chances de toucher au moins le Bonus 3, et 4 % de toucher le Quinté+ en désordre.",
+  "Le Complément couvre une autre arrivée : joués ensemble, les deux tickets ont 39 % de chances de toucher au moins le Bonus 3.",
+  "En placé, le 15 a 58 % de chances de finir dans les 3 premiers (cote 3,7).",
+  "Course ouverte : les 5 chevaux les plus probables ont 4 % de chances de faire l'arrivée. Plus c'est bas, plus les rapports montent.",
+  "Calcul : cotes du PMU, ajustées à 25 % par la presse, 100 000 arrivées simulées. Méthode en rodage, à juger sur une centaine de courses."
  ],
  "budget": {
   "semaine": 15
  },
  "hier": {
-  "texte": "Vendredi 4 décembre 2026 à Vincennes, arrivée 3-15-1-11-6. Le Sage avait 1 chevaux sur 5, L'Audacieux 1, le placé n'est pas rentré. Pas de bilan presse : les sélections publiées avant la course ne correspondaient pas aux partants."
+  "texte": "Vendredi 4 décembre 2026 à Vincennes, arrivée 3-15-1-11-6. Le Solide avait 1 chevaux sur 5, Le Complément 1, le placé n'est pas rentré. Pas de bilan presse : les sélections publiées avant la course ne correspondaient pas aux partants."
  },
  "resultats": [
   {
@@ -1218,14 +1224,90 @@
   }
  ],
  "suivi": {
-  "methode": "L'Audacieux, joué tous les jours sur le papier depuis le début : 24 Quintés, 48 € misés, 155,02 € récupérés."
+  "methode": "Les deux tickets Quinté+, joués tous les jours sur le papier depuis le début : 48 tickets, 96 € misés, 243,84 € récupérés."
  },
  "params": {
   "expo": 1.5,
   "trj": 0.745,
   "seuil_valeur": 1.2,
   "seuil_surcote": 0.85
- }
+ },
+ "explications": [
+  {
+   "titre": "Le Solide",
+   "intro": "Ces 5 chevaux sont ceux qui, ensemble, ont le plus de chances de contenir les 3 premiers de l'arrivée : 27 %. Ce n'est pas le choix de la presse ni celui du public, c'est la combinaison qui ressort le plus souvent sur 100 000 courses tirées au sort à partir des cotes.",
+   "chevaux": [
+    {
+     "num": 15,
+     "nom": "Jasmine de Vau",
+     "texte": "Cote 3,7, le public la voit gagner environ 1 fois sur 4, retenue par 30 journaux sur 30, dont 9 en n°1. Dans nos simulations, elle finit dans les 3 premiers 58 fois sur 100, dans les 5 premiers 81 fois sur 100. Ses dernières courses : 4e, au-delà de la 9e place, 8e. Menée par F. Nivard."
+    },
+    {
+     "num": 13,
+     "nom": "Jack des Ass",
+     "texte": "Cote 5,2, le public le voit gagner environ 1 fois sur 6, retenu par 30 journaux sur 30, dont 5 en n°1. Dans nos simulations, il finit dans les 3 premiers 47 fois sur 100, dans les 5 premiers 72 fois sur 100. Ses dernières courses : disqualifié, disqualifié, vainqueur. Mené par T. Duvaldestin."
+    },
+    {
+     "num": 6,
+     "nom": "Joker Ges",
+     "texte": "Cote 7,8, le public le voit gagner environ 1 fois sur 9, retenu par 30 journaux sur 30, dont 5 en n°1. Dans nos simulations, il finit dans les 3 premiers 38 fois sur 100, dans les 5 premiers 62 fois sur 100. Ses dernières courses : 3e, 4e, 3e. Mené par A. Abrivard."
+    },
+    {
+     "num": 11,
+     "nom": "Jerenal d'Hameline",
+     "texte": "Cote 9,1, le public le voit gagner environ 1 fois sur 11, retenu par 30 journaux sur 30, dont 10 en n°1. Dans nos simulations, il finit dans les 3 premiers 35 fois sur 100, dans les 5 premiers 59 fois sur 100. Ses dernières courses : 4e, disqualifié, 2e. Mené par A. Wiels."
+    },
+    {
+     "num": 5,
+     "nom": "Interim Boy",
+     "texte": "Cote 8,2, le public le voit gagner environ 1 fois sur 10, retenu par 14 journaux sur 30. Dans nos simulations, il finit dans les 3 premiers 25 fois sur 100, dans les 5 premiers 44 fois sur 100. Ses dernières courses : disqualifié, disqualifié, 2e. Mené par E. Raffin."
+    }
+   ]
+  },
+  {
+   "titre": "Le Complément",
+   "intro": "Il garde le 15, le 13, le 6 et remplace le 11 et le 5 par le 10 et le 4. Il sert les jours où le 11 ou le 5 manque les 3 premières places : il ajoute 12 chances sur 100 de toucher au moins le Bonus 3.",
+   "chevaux": [
+    {
+     "num": 10,
+     "nom": "Image d'Atalante",
+     "texte": "Cote 12,2, le public la voit gagner environ 1 fois sur 14, retenue par 20 journaux sur 30. Dans nos simulations, elle finit dans les 3 premiers 23 fois sur 100, dans les 5 premiers 41 fois sur 100. Ses dernières courses : 5e, 6e, 4e. Menée par A. Barrier."
+    },
+    {
+     "num": 4,
+     "nom": "Jour et Nuit",
+     "texte": "Cote 18,3, le public le voit gagner environ 1 fois sur 21, retenu par 25 journaux sur 30. Dans nos simulations, il finit dans les 3 premiers 19 fois sur 100, dans les 5 premiers 34 fois sur 100. Ses dernières courses : 3e, disqualifié, 4e. Mené par D. Thomain."
+    }
+   ]
+  },
+  {
+   "titre": "Pas retenus malgré la presse",
+   "intro": "La presse les aime, mais le public, qui lit aussi la presse et voit les dernières nouvelles, y croit moins. On suit les cotes.",
+   "chevaux": [
+    {
+     "num": 1,
+     "nom": "Joker de la Crière",
+     "texte": "Retenu par 27 journaux sur 30, mais sa cote est de 37,6 : le public le voit gagner environ 1 fois sur 44. Il finit dans les 5 premiers 21 fois sur 100 dans nos simulations, moins que les chevaux retenus."
+    },
+    {
+     "num": 3,
+     "nom": "Juana de Sey",
+     "texte": "Retenue par 20 journaux sur 30, mais sa cote est de 19,8 : le public la voit gagner environ 1 fois sur 23. Elle finit dans les 5 premiers 29 fois sur 100 dans nos simulations, moins que les chevaux retenus."
+    }
+   ]
+  },
+  {
+   "titre": "Le Simple Placé",
+   "intro": "Le cheval qui a le plus de chances de finir dans les 3 premiers : 58 %. Il rapporte peu, mais souvent.",
+   "chevaux": [
+    {
+     "num": 15,
+     "nom": "Jasmine de Vau",
+     "texte": "Cote 3,7, le public la voit gagner environ 1 fois sur 4, retenue par 30 journaux sur 30, dont 9 en n°1. Dans nos simulations, elle finit dans les 3 premiers 58 fois sur 100, dans les 5 premiers 81 fois sur 100. Ses dernières courses : 4e, au-delà de la 9e place, 8e. Menée par F. Nivard."
+    }
+   ]
+  }
+ ]
 }
 </script>
 
@@ -1258,15 +1340,16 @@
 
   <section>
     <h2>Les deux tickets du jour <button class="help" data-tip="tip-duel">?</button></h2>
-    <div class="tip" id="tip-duel">Le Sage joue les 5 chevaux que la presse préfère : il rentre plus souvent, mais comme tout le monde le joue, il rapporte moins. L'Audacieux garde 3 bases, ajoute un cheval que le public néglige et un outsider : il rentre moins souvent, mais quand il rentre, le rapport est bien meilleur. Chaque ticket coûte 2 €. Tu peux jouer l'un, l'autre, ou les deux.</div>
+    <div class="tip" id="tip-duel">Le Solide est la combinaison de 5 chevaux qui a le plus de chances de toucher au moins le Bonus 3. Le Complément change au moins 2 chevaux pour couvrir une autre arrivée : il rattrape une partie des jours où le Solide rate. Les chances viennent des cotes du PMU, ajustées par la presse, et de 100 000 arrivées tirées au sort. Chaque ticket coûte 2 €.</div>
     <div class="duel" id="duel"></div>
-    <p class="legendline"><span><i class="b"></i>base</span><span><i class="v"></i>valeur, le public le néglige</span><span><i class="o"></i>outsider, le coup de poker</span></p>
+    <p class="legendline"><span><i class="b"></i>base, dans les deux tickets</span><span><i class="v"></i>propre à ce ticket</span><span><i class="o"></i>outsider, 15 contre 1 ou plus</span></p>
     <div class="placecard" id="place"></div>
   </section>
 
   <section>
     <h2>Pourquoi ces chevaux</h2>
     <ul class="why" id="why"></ul>
+    <div id="expl"></div>
     <p class="note" id="hier"></p>
   </section>
 
@@ -1354,13 +1437,13 @@
 <!-- COMMENT LIRE -->
 <div class="pane" id="p-lire">
   <details open><summary>Quinté+ en désordre</summary><p>Tu choisis 5 chevaux. Si ce sont les 5 premiers de la course, dans n'importe quel ordre, tu gagnes le rapport désordre. Un ticket à 5 chevaux coûte 2 €. À 6 chevaux, ça fait 6 combinaisons, donc 12 €. À 7 chevaux, 42 €.</p></details>
-  <details><summary>Bonus 4 et Bonus 3</summary><p>Si 4 de tes 5 chevaux sont dans les 5 premiers, tu touches le Bonus 4. Si 3 le sont, le Bonus 3. C'est souvent petit, mais c'est ce qui fait que le ticket presse ne perd pas tout chaque fois.</p></details>
-  <details><summary>Simple Placé</summary><p>Un seul cheval. Il doit finir dans les 3 premiers. Ça rentre souvent, ça rapporte peu, c'est le pari le plus régulier. On y met 4 €.</p></details>
+  <details><summary>Bonus 4 et Bonus 3</summary><p>Si tes 5 chevaux contiennent les 4 premiers de l'arrivée, dans n'importe quel ordre, tu touches le Bonus 4. S'ils contiennent les 3 premiers, le Bonus 3. C'est souvent petit, mais c'est ce qui rentre le plus souvent.</p></details>
+  <details><summary>Simple Placé</summary><p>Un seul cheval. Il doit finir dans les 3 premiers. Ça rentre souvent, ça rapporte peu, c'est le pari le plus régulier. On y met 2 €.</p></details>
   <details><summary>Cote du matin</summary><p>Ce que le PMU estime que le cheval rapporterait s'il gagnait, pour 1 € misé. Une cote à 4,5 veut dire que le public le voit gagner environ une fois sur six. Elle bouge jusqu'au départ.</p></details>
   <details><summary>Part des mises</summary><p>La part de l'argent du public misée sur ce cheval. 24 % sur le 12 veut dire qu'un quart des mises Simple Gagnant est sur lui.</p></details>
-  <details><summary>Chance estimée et verdict</summary><p>La page pondère l'avis des 30 journaux pour donner une chance à chaque cheval, et la compare à la part des mises. "Le public le joue trop peu" veut dire que la presse croit plus en lui que les parieurs. C'est là qu'un pari peut rapporter plus qu'il ne le mérite. Attention, c'est une méthode en rodage, pas une certitude.</p></details>
-  <details><summary>Base, valeur, outsider</summary><p>Base : un cheval que presque tous les journaux retiennent. Valeur : un cheval bien placé par la presse mais que le public néglige. Outsider : un cheval peu cité, à grosse cote, mais qu'au moins un journal spécialisé met dans ses 3 premiers.</p></details>
-  <details><summary>Les fers à cheval, la confiance</summary><p>5 fers : la presse est unanime et nette. 4 : bon jour. 3 ou moins : la presse est partagée, la page ne conseille pas de jouer. Un fer en moins quand les cotes du matin manquent.</p></details>
+  <details><summary>Chance estimée et verdict</summary><p>La fiche de chaque cheval compare ce que dit la presse à ce que dit le public. C'est une information, pas un conseil : le public lit aussi la presse, et quand il s'écarte d'elle, c'est souvent qu'il sait quelque chose de plus récent. Les tickets, eux, partent des cotes.</p></details>
+  <details><summary>Base, valeur, outsider</summary><p>Base : un cheval présent dans les deux tickets. Valeur : un cheval propre à ce ticket. Outsider : un cheval à 15 contre 1 ou plus, celui qui fait monter le rapport.</p></details>
+  <details><summary>Les fers à cheval</summary><p>Ils mesurent les chances des deux tickets ensemble de toucher au moins le Bonus 3. 5 fers : 35 % ou plus. 4 : 25 %. 3 : 15 %. 2 : 8 %. La page ne conseille pas de jouer quand la course est verrouillée (tout le monde a les mêmes chevaux, le rapport sera faible), trop ouverte, ou quand la presse ne correspond pas aux partants.</p></details>
   <details><summary>Le budget</summary><p>15 € par semaine. C'est la règle qui compte plus que toutes les autres. Un ticket, c'est du plaisir. Dix tickets, c'est de l'argent perdu.</p></details>
   <details><summary>Ce que la page ne sait pas</summary><p>Elle ne connaît pas les non-partants annoncés après la préparation de la page, ni l'état de la piste à l'heure de la course, ni les cotes de dernière minute. Elle ne garantit rien : le PMU garde environ 25 % des mises avant de redistribuer, donc sur la durée, tout le monde perd un peu. La page sert à mieux choisir, à comprendre, et à ne pas dépasser le budget.</p></details>
 </div>
@@ -1437,12 +1520,12 @@
   // Verdict du jour
   var st = $('status');
   var titles = { jouer: 'Bon jour pour jouer', pas_de_jeu: 'Pas de jeu conseillé', budget: 'Budget de la semaine atteint', source_manquante: 'Pas de ticket ce matin' };
-  var lines = { jouer: 'La presse est nette, les cotes sont là, le budget le permet.', pas_de_jeu: D.raison_statut || 'La presse est trop partagée. Regarde quand même, et décide.', budget: 'On reprend lundi. Regarde la course pour le plaisir.', source_manquante: 'Les journaux n\'ont pas pu être relevés. Pas de ticket plutôt qu\'un ticket inventé.' };
+  var lines = { jouer: 'Course jouable, données vérifiées, le budget le permet.', pas_de_jeu: D.raison_statut || 'La presse est trop partagée. Regarde quand même, et décide.', budget: 'On reprend lundi. Regarde la course pour le plaisir.', source_manquante: 'Les journaux n\'ont pas pu être relevés. Pas de ticket plutôt qu\'un ticket inventé.' };
   if (D.statut === 'pas_de_jeu') st.classList.add('no'); if (D.statut === 'budget' || D.statut === 'source_manquante') st.classList.add('blocked');
   $('st-title').textContent = titles[D.statut]; $('st-line').textContent = lines[D.statut];
   var shoe = '<svg viewBox="0 0 24 24" class="SHOE"><path d="M12 3c5 0 8 3.6 8 8.2 0 3.6-1.6 6.4-3.4 8.8l-2.2-1.6c1.6-2.1 2.8-4.3 2.8-7.2C17.2 8 15.1 6 12 6S6.8 8 6.8 11.2c0 2.9 1.2 5.1 2.8 7.2l-2.2 1.6C5.6 17.6 4 14.8 4 11.2 4 6.6 7 3 12 3z" fill="currentColor"/></svg>';
   var sh = ''; for (var i = 1; i <= 5; i++) sh += shoe.replace('SHOE', i <= D.confiance ? 'on' : 'off');
-  $('shoes').innerHTML = sh + '<span>confiance ' + D.confiance + ' sur 5</span>';
+  $('shoes').innerHTML = sh + '<span>chances ' + D.confiance + ' sur 5</span>';
 
   var c = D.course;
   $('race').innerHTML = '<div class="time"><small>Départ</small>' + esc(c.heure) + '</div><div class="txt"><b>Quinté+ à ' + esc(c.hippodrome) + '</b>' + esc(c.prix) + ' (' + esc(c.rc) + '). ' + esc(c.detail) + '.'
@@ -1457,15 +1540,16 @@
   var okTickets = (D.statut === 'jouer' || D.statut === 'pas_de_jeu');
   if (okTickets) {
     $('duel').innerHTML =
-      slip('s', 'Le Sage', 'ticket presse', 'Les 5 préférés des journaux. Rentre plus souvent, rapporte moins.',
+      slip('s', 'Le Solide', 'ticket 1', 'La combinaison qui a le plus de chances de toucher au moins le Bonus 3.',
         T.presse.map(function (n) { return numBox(n, 'presse'); }).join(''),
         T.presse.map(function (n) { return n + ' ' + esc(byNum[n].nom); }).join(', '), eur(T.mise_quinte), '5 chevaux, désordre')
-      + slip('v', 'L\'Audacieux', 'ticket valeur', '3 bases, 1 cheval que le public néglige, 1 outsider. Rentre moins souvent, rapporte plus.',
+      + slip('v', 'Le Complément', 'ticket 2', 'Une autre arrivée possible, pour rattraper les jours où le Solide rate.',
         T.valeur.map(function (x) { return numBox(x.num, x.role, x.role); }).join(''),
         T.valeur.map(function (x) { return x.num + ' ' + esc(byNum[x.num].nom); }).join(', '), eur(T.mise_quinte), '5 chevaux, désordre');
     if (T.place) $('place').innerHTML = numBox(T.place.num, 'base') + '<div class="txt"><b>Simple Placé sur le ' + T.place.num + ' ' + esc(byNum[T.place.num].nom) + '</b><br>Cote du matin ' + cote(T.place.cote) + '. Il doit finir dans les 3 premiers.</div><span class="stake">' + eur(T.mise_place) + '</span>';
     else $('place').innerHTML = '<div class="txt">Pas de Simple Placé aujourd\'hui : les cotes du matin manquent ou aucun cheval ne vaut le coup.</div>';
     $('why').innerHTML = D.pourquoi.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('');
+    $('expl').innerHTML = (D.explications || []).map(function (b) { return '<div class="expl"><h3>' + esc(b.titre) + '</h3><p class="intro">' + esc(b.intro) + '</p>' + b.chevaux.map(function (c) { return '<div class="hx">' + numBox(c.num, 'base') + '<div><b>' + esc(c.nom) + '</b><br>' + esc(c.texte) + '</div></div>'; }).join('') + '</div>'; }).join('');
   } else {
     $('duel').innerHTML = ''; $('place').style.display = 'none'; $('why').innerHTML = '<li>Pas de ticket proposé aujourd\'hui.</li>';
   }
@@ -1490,15 +1574,15 @@
   function renderPlayed() {
     if (!T.presse || !T.presse.length || D.statut === 'source_manquante') { $('played').innerHTML = ''; return; }
     var vn = T.valeur.map(function (x) { return x.num; }), h = '';
-    h += '<button class="btn tog' + (hasEntry('quinte', T.presse) ? ' on' : '') + '" data-k="sage">Le Sage, ' + eur(T.mise_quinte) + '</button>';
-    h += '<button class="btn tog' + (hasEntry('quinte', vn) ? ' on' : '') + '" data-k="audacieux">L\'Audacieux, ' + eur(T.mise_quinte) + '</button>';
+    h += '<button class="btn tog' + (hasEntry('quinte', T.presse) ? ' on' : '') + '" data-k="sage">Le Solide, ' + eur(T.mise_quinte) + '</button>';
+    h += '<button class="btn tog' + (hasEntry('quinte', vn) ? ' on' : '') + '" data-k="audacieux">Le Complément, ' + eur(T.mise_quinte) + '</button>';
     if (T.place) h += '<button class="btn tog' + (hasEntry('place', [T.place.num]) ? ' on' : '') + '" data-k="place">Placé ' + T.place.num + ', ' + eur(T.mise_place) + '</button>';
     $('played').innerHTML = h;
     Array.prototype.forEach.call($('played').querySelectorAll('button'), function (b) {
       b.addEventListener('click', function () {
         var k = b.dataset.k;
-        if (k === 'sage') toggleEntry('quinte', T.presse, T.mise_quinte, 'Le Sage');
-        if (k === 'audacieux') toggleEntry('quinte', vn, T.mise_quinte, 'L\'Audacieux');
+        if (k === 'sage') toggleEntry('quinte', T.presse, T.mise_quinte, 'Le Solide');
+        if (k === 'audacieux') toggleEntry('quinte', vn, T.mise_quinte, 'Le Complément');
         if (k === 'place') toggleEntry('place', [T.place.num], T.mise_place, 'Simple Placé');
       });
     });
@@ -1598,8 +1682,8 @@
       + '<p class="note">' + (audace === 0 ? 'Ticket prudent : il rentre plus souvent, il rapporte moins.' : audace <= 40 ? 'Ticket équilibré : des bases et un coup de poker.' : 'Ticket très audacieux : gros rapport possible, mais il rentrera rarement.') + '</p>';
     var cv = T.valeur.map(function (x) { return x.num; });
     $('mine-cmp').innerHTML = '<h3>Face aux deux tickets du jour</h3><div class="cmp">'
-      + '<div>En commun avec Le Sage<b>' + mine.filter(function (x) { return T.presse.indexOf(x) >= 0; }).length + ' sur 5</b></div>'
-      + '<div>En commun avec L\'Audacieux<b>' + mine.filter(function (x) { return cv.indexOf(x) >= 0; }).length + ' sur 5</b></div>'
+      + '<div>En commun avec Le Solide<b>' + mine.filter(function (x) { return T.presse.indexOf(x) >= 0; }).length + ' sur 5</b></div>'
+      + '<div>En commun avec Le Complément<b>' + mine.filter(function (x) { return cv.indexOf(x) >= 0; }).length + ' sur 5</b></div>'
       + '<div>Tes chevaux à toi<b>' + (mine.filter(function (x) { return T.presse.indexOf(x) < 0 && cv.indexOf(x) < 0; }).join(', ') || 'aucun') + '</b></div></div>';
   }
   renderMine();
