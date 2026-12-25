@@ -85,6 +85,20 @@
   .num.presse,.num.base{background:var(--ink);color:var(--paper)}
   .num.valeur{background:var(--green);border-color:var(--green);color:#fff}
   .num.outsider{background:var(--red);border-color:var(--red);color:#fff}
+  .groupes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .grp{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px 6px;border-top:6px solid var(--ink)}
+  .grp.associes{border-top-color:var(--green)}
+  .grp.outsiders{border-top-color:var(--red)}
+  .grp.peu_cites{border-top-color:var(--gold)}
+  .grp h3{margin:0 0 2px;font-size:20px}
+  .grp .intro{margin:0 0 12px;font-size:15px;color:var(--muted)}
+  .grp .hx{display:flex;gap:12px;align-items:center;margin-bottom:10px;font-size:16px}
+  .grp .num{width:48px;height:48px;line-height:42px;font-size:22px;margin:0;flex:none}
+  .grp .num.associes{background:var(--green);border-color:var(--green);color:#fff}
+  .grp .num.outsiders{background:var(--red);border-color:var(--red);color:#fff}
+  .grp .num.peu_cites{background:var(--gold);border-color:var(--gold);color:#fff}
+  .grp .num.favoris{background:var(--ink);color:var(--paper)}
+  .grp .hx span{color:var(--muted);font-size:14px}
   .num small{position:absolute;left:-10px;right:-10px;bottom:-22px;font-size:12px;color:var(--muted);line-height:1;font-weight:600;letter-spacing:1px;text-transform:uppercase}
   .slip .names{font-size:15px;color:var(--muted);margin-top:-6px}
   .slip .foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:12px;border-top:2px dashed var(--rule)}
@@ -227,7 +241,7 @@
  "exemple": false,
  "date": "2026-12-25",
  "date_texte": "vendredi 25 décembre 2026",
- "genere_le": "10h05",
+ "genere_le": "11h20",
  "statut": "pas_de_jeu",
  "raison_statut": "Les cotes manquent : les chances sont estimées sur la seule presse, trop fragile pour conseiller de jouer.",
  "confiance": 4,
@@ -242,7 +256,7 @@
  "non_partants": [
   8
  ],
- "nb_journaux": 30,
+ "nb_journaux": 35,
  "partants": [
   {
    "num": 1,
@@ -253,11 +267,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 5,
-   "citations": 3,
+   "points": 20,
+   "citations": 8,
    "premiers": 0,
    "stats": "",
-   "pest": 0.0009,
+   "pest": 0.0057,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -271,11 +285,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 172,
-   "citations": 29,
-   "premiers": 8,
+   "points": 204,
+   "citations": 34,
+   "premiers": 10,
    "stats": "",
-   "pest": 0.1804,
+   "pest": 0.1865,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -289,11 +303,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 23,
-   "citations": 10,
+   "points": 29,
+   "citations": 11,
    "premiers": 0,
    "stats": "",
-   "pest": 0.0088,
+   "pest": 0.01,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -307,11 +321,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 103,
-   "citations": 25,
+   "points": 117,
+   "citations": 29,
    "premiers": 4,
    "stats": "",
-   "pest": 0.0836,
+   "pest": 0.081,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -325,11 +339,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 105,
-   "citations": 28,
+   "points": 115,
+   "citations": 32,
    "premiers": 0,
    "stats": "",
-   "pest": 0.086,
+   "pest": 0.0789,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -361,11 +375,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 150,
-   "citations": 29,
-   "premiers": 1,
+   "points": 183,
+   "citations": 34,
+   "premiers": 2,
    "stats": "",
-   "pest": 0.1469,
+   "pest": 0.1585,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -397,11 +411,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 184,
-   "citations": 30,
+   "points": 203,
+   "citations": 34,
    "premiers": 8,
    "stats": "",
-   "pest": 0.1996,
+   "pest": 0.1851,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -469,11 +483,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 163,
-   "citations": 30,
-   "premiers": 8,
+   "points": 189,
+   "citations": 35,
+   "premiers": 10,
    "stats": "",
-   "pest": 0.1664,
+   "pest": 0.1663,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -509,7 +523,7 @@
    "citations": 9,
    "premiers": 0,
    "stats": "",
-   "pest": 0.0077,
+   "pest": 0.0062,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -527,7 +541,7 @@
    "citations": 4,
    "premiers": 0,
    "stats": "",
-   "pest": 0.0012,
+   "pest": 0.0009,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -541,11 +555,11 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 24,
-   "citations": 14,
+   "points": 27,
+   "citations": 16,
    "premiers": 0,
    "stats": "",
-   "pest": 0.0094,
+   "pest": 0.009,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
@@ -559,17 +573,82 @@
    "musique": "",
    "cote": null,
    "pct": null,
-   "points": 123,
-   "citations": 28,
+   "points": 145,
+   "citations": 33,
    "premiers": 1,
    "stats": "",
-   "pest": 0.1091,
+   "pest": 0.1118,
    "pm": null,
    "ratio": null,
    "classe": "inconnue"
   }
  ],
  "journaux": [
+  {
+   "nom": "Tiercé Magazine",
+   "chevaux": [
+    2,
+    9,
+    3,
+    7,
+    18,
+    13,
+    1,
+    5
+   ]
+  },
+  {
+   "nom": "Equidia",
+   "chevaux": [
+    13,
+    18,
+    7,
+    2,
+    5,
+    1,
+    9,
+    4
+   ]
+  },
+  {
+   "nom": "Geny Courses",
+   "chevaux": [
+    2,
+    7,
+    13,
+    4,
+    9,
+    5,
+    18,
+    1
+   ]
+  },
+  {
+   "nom": "RTL",
+   "chevaux": [
+    7,
+    2,
+    9,
+    4,
+    1,
+    18,
+    17,
+    13
+   ]
+  },
+  {
+   "nom": "Paris Courses",
+   "chevaux": [
+    13,
+    7,
+    18,
+    1,
+    2,
+    4,
+    5,
+    17
+   ]
+  },
   {
    "nom": "La Voix du Nord",
    "chevaux": [
@@ -1007,19 +1086,19 @@
   "mise_quinte": 2,
   "mise_place": 2,
   "presse": [
-   9,
    2,
+   9,
    13,
    7,
    18
   ],
   "valeur": [
    {
-    "num": 9,
+    "num": 2,
     "role": "base"
    },
    {
-    "num": 2,
+    "num": 9,
     "role": "base"
    },
    {
@@ -1027,19 +1106,19 @@
     "role": "base"
    },
    {
-    "num": 5,
+    "num": 4,
     "role": "valeur"
    },
    {
-    "num": 4,
+    "num": 5,
     "role": "valeur"
    }
   ],
   "place": null
  },
  "pourquoi": [
-  "Le Solide a 29 % de chances de toucher au moins le Bonus 3, et 5 % de toucher le Quinté+ en désordre.",
-  "Le Complément couvre une autre arrivée : joués ensemble, les deux tickets ont 47 % de chances de toucher au moins le Bonus 3.",
+  "Le Solide a 30 % de chances de toucher au moins le Bonus 3, et 5 % de toucher le Quinté+ en désordre.",
+  "Le Complément couvre une autre arrivée : joués ensemble, les deux tickets ont 45 % de chances de toucher au moins le Bonus 3.",
   "Course ouverte : les 5 chevaux les plus probables ont 5 % de chances de faire l'arrivée. Plus c'est bas, plus les rapports montent.",
   "Calcul : presse seule, faute de cotes, 100 000 arrivées simulées. Méthode en rodage, à juger sur une centaine de courses."
  ],
@@ -1210,48 +1289,133 @@
  "explications": [
   {
    "titre": "Le Solide",
-   "intro": "Ces 5 chevaux sont ceux qui, ensemble, ont le plus de chances de contenir les 3 premiers de l'arrivée : 29 %. Ce n'est pas le choix de la presse ni celui du public, c'est la combinaison qui ressort le plus souvent sur 100 000 courses tirées au sort à partir des cotes.",
+   "intro": "Ces 5 chevaux sont ceux qui, ensemble, ont le plus de chances de contenir les 3 premiers de l'arrivée : 30 %. Ce n'est pas le choix de la presse ni celui du public, c'est la combinaison qui ressort le plus souvent sur 100 000 courses tirées au sort à partir des cotes.",
    "chevaux": [
-    {
-     "num": 9,
-     "nom": "Heaven d'Ecajeul",
-     "texte": "Retenu par 30 journaux sur 30, dont 8 en n°1. Dans nos simulations, il finit dans les 3 premiers 47 fois sur 100, dans les 5 premiers 73 fois sur 100."
-    },
     {
      "num": 2,
      "nom": "Hilton du Houlet",
-     "texte": "Retenu par 29 journaux sur 30, dont 8 en n°1. Dans nos simulations, il finit dans les 3 premiers 45 fois sur 100, dans les 5 premiers 70 fois sur 100."
+     "texte": "Retenu par 34 journaux sur 35, dont 10 en n°1. Dans nos simulations, il finit dans les 3 premiers 45 fois sur 100, dans les 5 premiers 71 fois sur 100."
+    },
+    {
+     "num": 9,
+     "nom": "Heaven d'Ecajeul",
+     "texte": "Retenu par 34 journaux sur 35, dont 8 en n°1. Dans nos simulations, il finit dans les 3 premiers 45 fois sur 100, dans les 5 premiers 71 fois sur 100."
     },
     {
      "num": 13,
      "nom": "Insert Boy",
-     "texte": "Retenu par 30 journaux sur 30, dont 8 en n°1. Dans nos simulations, il finit dans les 3 premiers 43 fois sur 100, dans les 5 premiers 69 fois sur 100."
+     "texte": "Retenu par 35 journaux sur 35, dont 10 en n°1. Dans nos simulations, il finit dans les 3 premiers 43 fois sur 100, dans les 5 premiers 68 fois sur 100."
     },
     {
      "num": 7,
      "nom": "Izijal",
-     "texte": "Retenu par 29 journaux sur 30, dont 1 en n°1. Dans nos simulations, il finit dans les 3 premiers 40 fois sur 100, dans les 5 premiers 66 fois sur 100."
+     "texte": "Retenu par 34 journaux sur 35, dont 2 en n°1. Dans nos simulations, il finit dans les 3 premiers 42 fois sur 100, dans les 5 premiers 67 fois sur 100."
     },
     {
      "num": 18,
      "nom": "Indy de Mai",
-     "texte": "Retenu par 28 journaux sur 30, dont 1 en n°1. Dans nos simulations, il finit dans les 3 premiers 34 fois sur 100, dans les 5 premiers 58 fois sur 100."
+     "texte": "Retenu par 33 journaux sur 35, dont 1 en n°1. Dans nos simulations, il finit dans les 3 premiers 35 fois sur 100, dans les 5 premiers 58 fois sur 100."
     }
    ]
   },
   {
    "titre": "Le Complément",
-   "intro": "Il garde le 9, le 2, le 13 et remplace le 7 et le 18 par le 5 et le 4. Il sert les jours où le 7 ou le 18 manque les 3 premières places : il ajoute 17 chances sur 100 de toucher au moins le Bonus 3.",
+   "intro": "Il garde le 2, le 9, le 13 et remplace le 7 et le 18 par le 4 et le 5. Il sert les jours où le 7 ou le 18 manque les 3 premières places : il ajoute 16 chances sur 100 de toucher au moins le Bonus 3.",
    "chevaux": [
+    {
+     "num": 4,
+     "nom": "Indy de la Fye",
+     "texte": "Retenu par 29 journaux sur 35, dont 4 en n°1. Dans nos simulations, il finit dans les 3 premiers 29 fois sur 100, dans les 5 premiers 50 fois sur 100."
+    },
     {
      "num": 5,
      "nom": "Horace d'Arthenay",
-     "texte": "Retenu par 28 journaux sur 30. Dans nos simulations, il finit dans les 3 premiers 30 fois sur 100, dans les 5 premiers 52 fois sur 100."
+     "texte": "Retenu par 32 journaux sur 35. Dans nos simulations, il finit dans les 3 premiers 28 fois sur 100, dans les 5 premiers 50 fois sur 100."
+    }
+   ]
+  }
+ ],
+ "groupes": [
+  {
+   "cle": "favoris",
+   "titre": "Les favoris",
+   "intro": "Les 3 chevaux qui ont le plus de chances de gagner.",
+   "chevaux": [
+    {
+     "num": 2,
+     "nom": "Hilton du Houlet",
+     "texte": "cité par 34 journaux sur 35, 10 fois en premier choix, 16 % de chances de gagner selon le calcul"
+    },
+    {
+     "num": 9,
+     "nom": "Heaven d'Ecajeul",
+     "texte": "cité par 34 journaux sur 35, 8 fois en premier choix, 16 % de chances de gagner selon le calcul"
+    },
+    {
+     "num": 13,
+     "nom": "Insert Boy",
+     "texte": "cité par 35 journaux sur 35, 10 fois en premier choix, 15 % de chances de gagner selon le calcul"
+    }
+   ]
+  },
+  {
+   "cle": "associes",
+   "titre": "Les associés",
+   "intro": "Juste derrière : à associer aux favoris dans un ticket.",
+   "chevaux": [
+    {
+     "num": 7,
+     "nom": "Izijal",
+     "texte": "cité par 34 journaux sur 35, 2 fois en premier choix, 14 % de chances de gagner selon le calcul"
+    },
+    {
+     "num": 18,
+     "nom": "Indy de Mai",
+     "texte": "cité par 33 journaux sur 35, 1 fois en premier choix, 11 % de chances de gagner selon le calcul"
     },
     {
      "num": 4,
      "nom": "Indy de la Fye",
-     "texte": "Retenu par 25 journaux sur 30, dont 4 en n°1. Dans nos simulations, il finit dans les 3 premiers 29 fois sur 100, dans les 5 premiers 52 fois sur 100."
+     "texte": "cité par 29 journaux sur 35, 4 fois en premier choix, 9 % de chances de gagner selon le calcul"
+    }
+   ]
+  },
+  {
+   "cle": "outsiders",
+   "titre": "Les outsiders",
+   "intro": "Moins attendus, mais capables de se placer.",
+   "chevaux": [
+    {
+     "num": 5,
+     "nom": "Horace d'Arthenay",
+     "texte": "cité par 32 journaux sur 35, 9 % de chances de gagner selon le calcul"
+    },
+    {
+     "num": 3,
+     "nom": "Iaselma",
+     "texte": "cité par 11 journaux sur 35, 2 % de chances de gagner selon le calcul"
+    },
+    {
+     "num": 17,
+     "nom": "Idéal de Nganda",
+     "texte": "cité par 16 journaux sur 35, 2 % de chances de gagner selon le calcul"
+    }
+   ]
+  },
+  {
+   "cle": "peu_cites",
+   "titre": "Les peu cités",
+   "intro": "Presque oubliés par la presse : de quoi faire un gros rapport s'ils arrivent.",
+   "chevaux": [
+    {
+     "num": 15,
+     "nom": "Hélali de Montceau",
+     "texte": "cité par 9 journaux sur 35, 2 % de chances de gagner selon le calcul"
+    },
+    {
+     "num": 1,
+     "nom": "Hirius de Guez",
+     "texte": "cité par 8 journaux sur 35, 2 % de chances de gagner selon le calcul"
     }
    ]
   }
@@ -1292,6 +1456,12 @@
     <div class="duel" id="duel"></div>
     <p class="legendline"><span><i class="b"></i>base, dans les deux tickets</span><span><i class="v"></i>propre à ce ticket</span><span><i class="o"></i>outsider, 15 contre 1 ou plus</span></p>
     <div class="placecard" id="place"></div>
+  </section>
+
+  <section id="sec-groupes">
+    <h2>Les chevaux par catégorie <button class="help" data-tip="tip-groupes">?</button></h2>
+    <div class="tip" id="tip-groupes">Les partants sont rangés selon leurs chances de gagner, tirées des cotes et de la presse. Les 3 premiers sont les favoris, les 3 suivants les associés, puis 3 outsiders. Les peu cités sont les 2 meilleurs chevaux parmi ceux que presque aucun journal ne retient.</div>
+    <div class="groupes" id="groupes"></div>
   </section>
 
   <section>
@@ -1501,6 +1671,9 @@
   } else {
     $('duel').innerHTML = ''; $('place').style.display = 'none'; $('why').innerHTML = '<li>Pas de ticket proposé aujourd\'hui.</li>';
   }
+  var G = (D.groupes || []).filter(function (g) { return g.chevaux && g.chevaux.length; });
+  if (G.length) $('groupes').innerHTML = G.map(function (g) { return '<div class="grp ' + esc(g.cle) + '"><h3>' + esc(g.titre) + '</h3><p class="intro">' + esc(g.intro) + '</p>' + g.chevaux.map(function (c) { return '<div class="hx"><div class="num ' + esc(g.cle) + '">' + c.num + '</div><div><b>' + esc(c.nom) + '</b><br><span>' + esc(c.texte) + '</span></div></div>'; }).join('') + '</div>'; }).join('');
+  else $('sec-groupes').style.display = 'none';
   $('hier').textContent = D.hier ? 'Hier : ' + D.hier.texte : '';
 
   // Budget et déclaration des tickets joués, tout en local
