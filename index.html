@@ -214,6 +214,10 @@
   details{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:6px 18px;margin-bottom:10px}
   summary{cursor:pointer;font-family:Georgia,serif;font-weight:bold;font-size:20px;padding:10px 0}
   details p{padding:2px 0 12px;font-size:17px}
+  .raison{margin:0 0 14px}
+  .raison h3{font-family:Georgia,serif;font-size:17px;margin:14px 0 4px}
+  .raison ul{margin:0 0 6px;padding-left:20px;font-size:16px}
+  .raison li{margin:5px 0}
 
   .legal{font-size:14px;color:var(--muted);border-top:1px solid var(--rule);padding-top:12px;margin-top:34px}
 
@@ -1426,7 +1430,52 @@
     }
    ]
   }
- ]
+ ],
+ "analyse": [
+  {
+   "titre": "Ce que le calcul voit",
+   "lignes": [
+    "Les chances sont calculées à partir de la presse seule, car les cotes du matin manquent.",
+    "Deux cofavoris presque à égalité : le 8 Château Esquiule (19 % de gagner) et le 2 Eh Man (18 %). Le 5 Morpho suit à 12 %.",
+    "Derrière, 5 chevaux se tiennent entre 5 et 10 % : 4, 1, 13, 14, 6. Aucun ne se détache, l'arrivée peut sortir de n'importe lequel."
+   ]
+  },
+  {
+   "titre": "Pourquoi ces deux tickets",
+   "lignes": [
+    "Le Solide (8-2-5-4-1) contient les 3 premiers dans 20 % des 100 000 arrivées simulées, soit 1 fois sur 5.",
+    "Les deux tickets gardent 8, 2, 5. Le pari : au moins 2 des 3 premiers sortent de là.",
+    "Le Complément (8-2-5-13-14) rattrape une partie des jours où le Solide rate. Ensemble, ils touchent au moins le Bonus 3 dans 33 % des cas, soit 1 fois sur 3.",
+    "Le point faible : si un cheval hors de 1-2-4-5-8-13-14 finit dans les 3 premiers, les deux tickets perdent. Ça arrive dans 56 % des simulations."
+   ]
+  },
+  {
+   "titre": "Chance de gagner ou gain d'argent",
+   "lignes": [
+    "Les tickets coûtent 4 €. Pour rentrer dans ses frais en moyenne, le Bonus 3 doit payer au moins 12 € environ quand il tombe.",
+    "Dans 46 % des arrivées où l'on gagne, le 8 et le 2 sont tous les deux dans les 3 premiers. Ce sont les arrivées où beaucoup de joueurs gagnent, donc où le Bonus 3 paie peu.",
+    "Conclusion : une bonne part des arrivées gagnantes se fait sans les deux favoris réunis. Le rapport peut alors dépasser ce seuil.",
+    "La page ne sait pas encore estimer le rapport du Bonus 3 à l'avance : c'est un ordre de grandeur, pas une certitude."
+   ]
+  },
+  {
+   "titre": "Ce qu'il faut garder en tête",
+   "lignes": [
+    "Sans les cotes, le calcul ignore l'avis du public et les nouvelles du matin. Il perd sa base la plus solide : un fer est retiré.",
+    "Le calcul a tendance à surestimer les chances des favoris de finir 2e ou 3e. Les pourcentages sont donc plutôt optimistes.",
+    "Méthode en rodage depuis décembre 2026 : à juger sur une centaine de courses."
+   ]
+  },
+  {
+   "titre": "Le verdict",
+   "lignes": [
+    "Pas de jeu conseillé, 3 fers sur 5. Les cotes manquent : les chances sont estimées sur la seule presse, trop fragile pour conseiller de jouer.",
+    "Ce qui peut donner tort : un trio avec un seul favori et deux chevaux du peloton paierait bien plus que le seuil. C'est le seul cas où ces tickets rapportent vraiment."
+   ]
+  }
+ ],
+ "ensemble": 0.3262,
+ "avec_cotes": false
 }
 </script>
 
@@ -1456,6 +1505,7 @@
     <div><p id="st-line"></p><div class="shoes" id="shoes"></div></div>
   </div>
   <div class="racecard" id="race"></div>
+  <details class="raison" id="analyse" hidden><summary>Comment on arrive à ce résultat</summary><div id="analyse-body"></div></details>
 
   <section>
     <h2>Les deux tickets du jour <button class="help" data-tip="tip-duel">?</button></h2>
@@ -1568,7 +1618,7 @@
   <details><summary>Part des mises</summary><p>La part de l'argent du public misée sur ce cheval. 24 % sur le 12 veut dire qu'un quart des mises Simple Gagnant est sur lui.</p></details>
   <details><summary>Chance estimée et verdict</summary><p>La fiche de chaque cheval compare ce que dit la presse à ce que dit le public. C'est une information, pas un conseil : le public lit aussi la presse, et quand il s'écarte d'elle, c'est souvent qu'il sait quelque chose de plus récent. Les tickets, eux, partent des cotes.</p></details>
   <details><summary>Base, valeur, outsider</summary><p>Base : un cheval présent dans les deux tickets. Valeur : un cheval propre à ce ticket. Outsider : un cheval à 15 contre 1 ou plus, celui qui fait monter le rapport.</p></details>
-  <details><summary>Les fers à cheval</summary><p>Ils mesurent les chances des deux tickets ensemble de toucher au moins le Bonus 3. 5 fers : 35 % ou plus. 4 : 25 %. 3 : 15 %. 2 : 8 %. La page ne conseille pas de jouer quand la course est verrouillée (tout le monde a les mêmes chevaux, le rapport sera faible), trop ouverte, ou quand la presse ne correspond pas aux partants.</p></details>
+  <details><summary>Les fers à cheval</summary><p>Ils mesurent les chances des deux tickets ensemble de toucher au moins le Bonus 3. 5 fers : 35 % ou plus. 4 : 25 %. 3 : 15 %. 2 : 8 %. Quand les cotes du matin manquent, un fer est retiré et la page ne conseille pas de jouer : la presse seule est trop fragile. La page ne conseille pas de jouer quand la course est verrouillée (tout le monde a les mêmes chevaux, le rapport sera faible), trop ouverte, ou quand la presse ne correspond pas aux partants.</p></details>
   <details><summary>Le budget</summary><p>15 € par semaine. C'est la règle qui compte plus que toutes les autres. Un ticket, c'est du plaisir. Dix tickets, c'est de l'argent perdu.</p></details>
   <details><summary>Ce que la page ne sait pas</summary><p>Elle ne connaît pas les non-partants annoncés après la préparation de la page, ni l'état de la piste à l'heure de la course, ni les cotes de dernière minute. Elle ne garantit rien : le PMU garde environ 25 % des mises avant de redistribuer, donc sur la durée, tout le monde perd un peu. La page sert à mieux choisir, à comprendre, et à ne pas dépasser le budget.</p></details>
 </div>
@@ -1650,7 +1700,11 @@
   $('st-title').textContent = titles[D.statut]; $('st-line').textContent = lines[D.statut];
   var shoe = '<svg viewBox="0 0 24 24" class="SHOE"><path d="M12 3c5 0 8 3.6 8 8.2 0 3.6-1.6 6.4-3.4 8.8l-2.2-1.6c1.6-2.1 2.8-4.3 2.8-7.2C17.2 8 15.1 6 12 6S6.8 8 6.8 11.2c0 2.9 1.2 5.1 2.8 7.2l-2.2 1.6C5.6 17.6 4 14.8 4 11.2 4 6.6 7 3 12 3z" fill="currentColor"/></svg>';
   var sh = ''; for (var i = 1; i <= 5; i++) sh += shoe.replace('SHOE', i <= D.confiance ? 'on' : 'off');
-  $('shoes').innerHTML = sh + '<span>chances ' + D.confiance + ' sur 5</span>';
+  $('shoes').innerHTML = sh + '<span>chances ' + D.confiance + ' sur 5' + (D.ensemble != null ? ' : ' + Math.round(D.ensemble * 100) + ' % de toucher au moins le Bonus 3' + (D.avec_cotes === false ? ' (presse seule)' : '') : '') + '</span>';
+  if (D.analyse && D.analyse.length) {
+    $('analyse-body').innerHTML = D.analyse.map(function (sec) { return '<h3>' + esc(sec.titre) + '</h3><ul>' + sec.lignes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>'; }).join('');
+    $('analyse').hidden = false;
+  }
 
   var c = D.course;
   $('race').innerHTML = '<div class="time"><small>Départ</small>' + esc(c.heure) + '</div><div class="txt"><b>Quinté+ à ' + esc(c.hippodrome) + '</b>' + esc(c.prix) + ' (' + esc(c.rc) + '). ' + esc(c.detail) + '.'
